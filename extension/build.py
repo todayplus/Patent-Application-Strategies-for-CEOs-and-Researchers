@@ -7,7 +7,7 @@
 
 CFG = {
     "slug": "patent-application-strategies",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "name": "CEO·연구자를 위한 특허출원 전략",
     "short_name": "출원전략",
     "desc": "지식재산처 발간 가이드의 13개 이슈를 검색하고 즐겨찾기합니다. 청구범위 작성부터 해외 특허 확보까지 다룹니다.",
